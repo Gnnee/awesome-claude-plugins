@@ -1,0 +1,3 @@
+# Bash cannot run a script checked out with Windows line endings.
+*.sh text eol=lf
+*.md text eol=lf

@@ -1,0 +1,13 @@
+{
+  "name": "handoff",
+  "version": "1.0.0",
+  "description": "Let Claude Code and Codex share one project: switch when usage runs out, or work side by side without conflicts",
+  "author": {
+    "name": "Gnnee",
+    "url": "https://github.com/Gnnee"
+  },
+  "homepage": "https://github.com/Gnnee/awesome-claude-plugins/tree/master/handoff",
+  "repository": "https://github.com/Gnnee/awesome-claude-plugins",
+  "license": "MIT",
+  "keywords": ["codex", "chatgpt", "handoff", "agents-md", "worktree", "multi-agent"]
+}

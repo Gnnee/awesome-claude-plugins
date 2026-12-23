@@ -171,6 +171,13 @@
       "description": "Analyze coding patterns and get personalized learning resources",
       "author": "Composio",
       "tags": ["productivity", "learning", "growth", "analytics"]
+    },
+    {
+      "name": "handoff",
+      "category": "productivity",
+      "description": "Let Claude Code and Codex share one project: switch when usage runs out, or work side by side without conflicts",
+      "author": "Gnnee",
+      "tags": ["codex", "chatgpt", "handoff", "agents-md", "worktree"]
     }
   ],
   "categories": [
