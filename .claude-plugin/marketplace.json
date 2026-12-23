@@ -249,6 +249,16 @@
       "author": {
         "name": "Composio"
       }
+    },
+    {
+      "name": "handoff",
+      "source": "./handoff",
+      "description": "Let Claude Code and Codex share one project: switch when usage runs out, or work side by side without conflicts",
+      "category": "productivity",
+      "tags": ["codex", "chatgpt", "handoff", "agents-md", "worktree"],
+      "author": {
+        "name": "Gnnee"
+      }
     }
   ]
 }
